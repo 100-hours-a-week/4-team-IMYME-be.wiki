@@ -1,0 +1,1 @@
+[ERD 설계 NOTION](https://www.notion.so/1-2dcb5ab3a8c280e1bdb4f41352311690)
